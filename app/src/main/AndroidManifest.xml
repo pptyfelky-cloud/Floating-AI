@@ -10,8 +10,7 @@
     <application
         android:allowBackup="true"
         android:label="Floating AI"
-        android:theme="@android:style/Theme.Material.Light.NoActionBar"
-        android:usesCleartextTraffic="false">
+        android:theme="@android:style/Theme.Material.Light.NoActionBar">
 
         <activity
             android:name=".MainActivity"
