@@ -22,6 +22,9 @@
             </intent-filter>
 
         </activity>
-
+<service
+    android:name=".FloatingService"
+    android:exported="false"
+    android:stopWithTask="false" />
     </application>
 </manifest>
